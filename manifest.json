@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Cherry Leads",
+  "version": "1.0",
+  "description": "Cherry Leads - Advanced GMB lead scraper with smart email extraction and filtering.",
+  "action": {
+    "default_icon": {
+      "16": "icon128.png",
+      "48": "icon128.png",
+      "128": "icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "tabs",
+    "storage",
+    "scripting",
+    "notifications"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "icons": {
+    "128": "icon128.png"
+  }
+}
